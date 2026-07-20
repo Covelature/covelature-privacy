@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Covelature</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #F5F0E8;
+    --cream-dark: #EDE7D9;
+    --green: #2D5016;
+    --green-mid: #3D6B1F;
+    --green-light: #4A7A25;
+    --gold: #B8922A;
+    --gold-light: #C9A84C;
+    --text: #1A1A0F;
+    --text-mid: #3A3A28;
+    --text-muted: #6B6B50;
+    --border: rgba(45, 80, 22, 0.15);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    min-height: 100vh;
+  }
+
+  header {
+    background: var(--green);
+    padding: 2.5rem 2rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .wordmark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 0.75rem;
+  }
+
+  header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 400;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+
+  header p {
+    font-size: 13px;
+    color: rgba(245, 240, 232, 0.6);
+    font-weight: 300;
+    letter-spacing: 0.03em;
+  }
+
+  .gold-rule {
+    width: 48px;
+    height: 1px;
+    background: var(--gold);
+    margin: 1rem auto;
+  }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+  }
+
+  .intro {
+    background: var(--cream-dark);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 3rem;
+    font-size: 15px;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+
+  section {
+    margin-bottom: 2.75rem;
+  }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--green);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.5px solid var(--border);
+  }
+
+  h3 {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 1.5rem 0 0.5rem;
+  }
+
+  p {
+    color: var(--text-mid);
+    margin-bottom: 1rem;
+    font-size: 15px;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0.5rem 0 1rem;
+    padding: 0;
+  }
+
+  ul li {
+    font-size: 15px;
+    color: var(--text-mid);
+    padding: 0.35rem 0 0.35rem 1.25rem;
+    position: relative;
+    border-bottom: 0.5px solid var(--border);
+  }
+
+  ul li:last-child { border-bottom: none; }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+
+  .highlight-box {
+    background: var(--green);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .highlight-box p {
+    color: rgba(245, 240, 232, 0.85);
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .highlight-box strong {
+    color: var(--gold-light);
+    font-weight: 500;
+  }
+
+  a {
+    color: var(--green-mid);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  a:hover { color: var(--gold); }
+
+  footer {
+    background: var(--green);
+    text-align: center;
+    padding: 2rem;
+  }
+
+  footer p {
+    color: rgba(245, 240, 232, 0.5);
+    font-size: 12px;
+    margin: 0;
+    letter-spacing: 0.05em;
+  }
+
+  footer .footer-brand {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold-light);
+    font-size: 18px;
+    font-weight: 400;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  @media (max-width: 600px) {
+    main { padding: 2rem 1.25rem 4rem; }
+    header { padding: 2rem 1.25rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="wordmark">Covelature</p>
+  <h1>Privacy Policy</h1>
+  <div class="gold-rule"></div>
+  <p>Effective date: June 1, 2026 &nbsp;&bull;&nbsp; Last updated: July 20, 2026</p>
+</header>
+
+<main>
+
+  <div class="intro">
+    Your relationship is personal. This policy explains exactly what data we collect, why we collect it, and how we protect it. We do not sell your data. We do not run ads. Covelature exists to serve your relationships — not to monetize them.
+  </div>
+
+  <section>
+    <h2>1. Who we are</h2>
+    <p>Covelature is a relationship app for couples and singles, developed and operated by Covelature, LLC, based in Atlanta, Georgia. If you have questions about this policy, you can reach us at <a href="mailto:privacy@covelature.com">privacy@covelature.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>2. What we collect</h2>
+
+    <h3>Account information</h3>
+    <ul>
+      <li>Email address (used to create and authenticate your account)</li>
+      <li>A display name or identifier you choose</li>
+    </ul>
+
+    <h3>Profile information (Singles Mode)</h3>
+    <ul>
+      <li>A profile photo you choose to upload</li>
+      <li>A short bio you write</li>
+      <li>Your date of birth, which we use to calculate and display your age</li>
+      <li>Your sex/gender selection</li>
+    </ul>
+
+    <h3>Connection data</h3>
+    <ul>
+      <li>Invite and connection codes used to link you with a partner or with people in your Circle</li>
+      <li>Records of who you are connected to, and connection or conversion requests</li>
+    </ul>
+
+    <h3>Couple and relationship data</h3>
+    <ul>
+      <li>A couple ID linking you to your partner's account</li>
+      <li>Subscription tier associated with your couple</li>
+      <li>Date challenge attempts, scores, and completion status</li>
+    </ul>
+
+    <h3>Atom AI session data</h3>
+    <ul>
+      <li>Messages you send to Atom, our relationship coaching agent</li>
+      <li>Session history used to maintain context within a conversation</li>
+      <li>Coaching session logs stored to track session usage and enforce your plan limits</li>
+    </ul>
+
+    <h3>Technical data</h3>
+    <ul>
+      <li>Session tokens used to authenticate your requests</li>
+      <li>Timestamps of activity (e.g., when a challenge was completed)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Camera and photo access</h2>
+    <p>If you use Singles Mode and choose to set a profile photo, we ask for permission to access your photo library or camera so you can select or take a picture. We access these <em>only</em> when you actively choose to add or change your profile photo, and only after you grant permission. The photo you select is uploaded and stored so it can be shown on your profile. We do not access your camera or photo library in the background or for any other purpose.</p>
+  </section>
+
+  <section>
+    <h2>4. What we do not collect</h2>
+    <ul>
+      <li>We do not collect your location</li>
+      <li>We do not access your microphone or contacts</li>
+      <li>We do not track your activity outside the app</li>
+      <li>We do not collect payment card details — payments are processed by Apple and never reach our servers</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. How we use your data</h2>
+    <p>We use the data we collect solely to operate and improve Covelature:</p>
+    <ul>
+      <li>To authenticate you and connect you to your partner or your Circle</li>
+      <li>To build and display your Singles profile to people you connect with</li>
+      <li>To deliver date challenges, track your progress, and display scores</li>
+      <li>To power Atom, our AI relationship coach, using your session context</li>
+      <li>To enforce your plan's session limits and paywall logic</li>
+      <li>To respond to support requests</li>
+    </ul>
+    <p>We do not use your data for advertising, profiling, or sale to third parties.</p>
+  </section>
+
+  <section>
+    <h2>6. AI and third-party services</h2>
+
+    <div class="highlight-box">
+      <p><strong>Atom uses Anthropic's Claude API.</strong> When you send a message to Atom, it is processed by Anthropic's servers to generate a response. Anthropic's data handling practices are governed by their own <a href="https://www.anthropic.com/legal/privacy" style="color: var(--gold-light);">privacy policy</a>. We do not send your name, email, or account identifiers to Anthropic — only the message content and session context needed to generate a response.</p>
+    </div>
+
+    <p>We use Supabase to store and manage your account data, including profile photos, which are held in Supabase storage. Supabase is a GDPR-compliant infrastructure provider. Data is stored on servers in the United States.</p>
+  </section>
+
+  <section>
+    <h2>7. Data sharing</h2>
+    <p>We do not sell, rent, or share your personal data with advertisers or data brokers. We may share data only in these limited circumstances:</p>
+    <ul>
+      <li>With infrastructure providers (Supabase, Anthropic) as described above, strictly to operate the app</li>
+      <li>With people you choose to connect with, who can see the profile information you provide</li>
+      <li>If required by law or valid legal process</li>
+      <li>To protect the safety or rights of our users or the public</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Data retention</h2>
+    <p>We retain your account data, profile information, and profile photos for as long as your account is active. Atom session logs are retained to support session continuity and usage enforcement. If you delete your account, your data is removed from our active systems within 30 days.</p>
+  </section>
+
+  <section>
+    <h2>9. Your rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Delete your account and associated data at any time from within the app (Settings → Delete Account)</li>
+      <li>Request a copy of your data by contacting us</li>
+    </ul>
+    <p>To exercise any of these rights, email us at <a href="mailto:privacy@covelature.com">privacy@covelature.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>10. Children's privacy</h2>
+    <p>Covelature is intended for adults 18 years of age and older. We do not knowingly collect personal data from anyone under 18. If we learn that we have collected data from a minor, we will delete it promptly.</p>
+  </section>
+
+  <section>
+    <h2>11. Changes to this policy</h2>
+    <p>We may update this policy as the app evolves. If we make material changes, we will notify you through the app or by email. The effective date at the top of this page will always reflect the most recent version.</p>
+  </section>
+
+  <section>
+    <h2>12. Contact</h2>
+    <p>Questions, requests, or concerns about your privacy:</p>
+    <ul>
+      <li>Email: <a href="mailto:privacy@covelature.com">privacy@covelature.com</a></li>
+      <li>Covelature — Atlanta, Georgia, USA</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <span class="footer-brand">Covelature</span>
+  <p>© 2026 Covelature. All rights reserved. &nbsp;&bull;&nbsp; Atlanta, Georgia</p>
+</footer>
+
+</body>
+</html>
